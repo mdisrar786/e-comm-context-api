@@ -1,0 +1,11 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+/* carousel arrow  */
+.arrows{
+  height: 40px;
+  width: 40px;
+  margin: 1px;
+}
